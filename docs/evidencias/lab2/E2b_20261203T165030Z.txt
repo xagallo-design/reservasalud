@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E018 · repo=xagallo-design/reservasalud · rama=main · commit=2f0fd5e · hora=2026-12-03T16:50:30Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/xagallo-design/reservasalud/rulesets
+
+[{"id":28675171,"name":"main protegida","target":"branch","source_type":"Repository","source":"xagallo-design/reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5YWz74zgG1jGM","_links":{"self":{"href":"https://api.github.com/repos/xagallo-design/reservasalud/rulesets/28675171"},"html":{"href":"https://github.com/xagallo-design/reservasalud/rules/28675171"}},"created_at":"2026-12-03T17:45:13.565+01:00","updated_at":"2026-12-03T17:45:13.601+01:00"}]
+== CÓDIGO DE SALIDA: 0
