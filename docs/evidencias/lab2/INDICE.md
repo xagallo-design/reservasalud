@@ -1,0 +1,7 @@
+# Índice de evidencias · Lab 2 · E018
+
+| ID | Qué demuestra | Archivo | Commit | Enlace (PR, ejecución del pipeline o Release) |
+|---|---|---|---|---|
+| E1 | Versiones del equipo | [E1_20261203T164816Z.txt](E1_20261203T164816Z.txt) | `2f0fd5e` |  |
+| E2 | Push directo a main rechazado por el ruleset | [E2_20261203T164851Z.txt](E2_20261203T164851Z.txt) | `63625e3` |  |
+| E2b | Ruleset activo en el repositorio | [E2b_20261203T165030Z.txt](E2b_20261203T165030Z.txt) | `2f0fd5e` |  |
