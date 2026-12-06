@@ -7,3 +7,4 @@
 | E2b | Ruleset activo en el repositorio | [E2b_20261203T165030Z.txt](E2b_20261203T165030Z.txt) | `2f0fd5e` |  |
 | E3 | Reserva creada, historial y SMS en Mailpit | [E3_20261203T170128Z.txt](E3_20261203T170128Z.txt) | `dc3ced8` |  |
 | E4 | Línea base de SonarQube Cloud en main | [E4_20261203T171103Z.txt](E4_20261203T171103Z.txt) | `93c3db4` |  |
+| E5 | Hotspots y bus factor del historial; V(G) con Ruff | [E5_20261206T210928Z.txt](E5_20261206T210928Z.txt) | `0d3fe71` |  |

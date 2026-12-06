@@ -1,0 +1,59 @@
+== EVIDENCIA E5 · alumno=E018 · repo=xagallo-design/reservasalud · rama=docs/diagnostico · commit=0d3fe71 · hora=2026-12-06T21:09:28Z
+== QUÉ DEMUESTRA: Hotspots y bus factor del historial; V(G) con Ruff
+== ORDEN: bash -c 
+echo "=== ARCHIVOS MAS MODIFICADOS ==="
+git log --format= --name-only | grep -v "^$" | sort | uniq -c | sort -rn | head -8
+
+echo "=== BUS FACTOR ==="
+git shortlog -sn HEAD -- src/citas_api/servicio_citas.py
+
+echo "=== HISTORIAL ORIGINAL ==="
+git log lab2-inicio -15 --oneline
+
+echo "=== COMPLEJIDAD CICLOMATICA ==="
+ruff check src --select C901 --config "lint.mccabe.max-complexity=0" --output-format concise
+
+
+=== ARCHIVOS MAS MODIFICADOS ===
+     10 src/citas_api/servicio_citas.py
+      3 src/citas_api/main.py
+      3 docs/evidencias/lab2/INDICE.md
+      2 requirements.txt
+      2 requirements.in
+      1 tests/caracterizacion/test_ejemplo_reservar.py
+      1 tests/caracterizacion/conftest.py
+      1 tests/caracterizacion/__init__.py
+=== BUS FACTOR ===
+     8	Marta Ruiz
+     2	Óscar Lema
+=== HISTORIAL ORIGINAL ===
+245e606 chore: punto de partida del Lab 2
+17f99b0 feat(dominio): módulo agenda para la refactorización
+98ac8bc hotfix horario hasta 19:30
+159bcb1 docs: README
+22b61df quitar espacios del teléfono también en el historial
+af6ec61 wip justificantes
+7899249 no permitir fines de semana
+4b5193f validar teléfono
+b3a06b4 historial de paciente
+416c94e docker compose para desarrollo
+6b825ee arreglo cancelar: 24h y SMS
+6f6bbe5 cancelar citas
+647748c fix: cardiología dura 45 minutos
+dffee9d añadir SMS de confirmación
+d241a07 Primera versión de la API de citas
+=== COMPLEJIDAD CICLOMATICA ===
+src/citas_api/dominio/agenda.py:20:5: C901 `solapa` is too complex (1 > 0)
+src/citas_api/main.py:20:5: C901 `salud` is too complex (1 > 0)
+src/citas_api/main.py:25:5: C901 `especialidades` is too complex (1 > 0)
+src/citas_api/main.py:30:5: C901 `reservar` is too complex (1 > 0)
+src/citas_api/main.py:35:5: C901 `cancelar` is too complex (1 > 0)
+src/citas_api/main.py:41:5: C901 `historial` is too complex (1 > 0)
+src/citas_api/servicio_citas.py:30:9: C901 `__init__` is too complex (1 > 0)
+src/citas_api/servicio_citas.py:40:9: C901 `crear_tablas` is too complex (3 > 0)
+src/citas_api/servicio_citas.py:67:9: C901 `reservar` is too complex (13 > 0)
+src/citas_api/servicio_citas.py:143:9: C901 `cancelar` is too complex (5 > 0)
+src/citas_api/servicio_citas.py:176:9: C901 `historial` is too complex (2 > 0)
+Found 11 errors.
+
+== CÓDIGO DE SALIDA: 1
