@@ -1,51 +1,215 @@
-# Plan de ACS · ReservaSalud · v0.0 (plantilla)
+# Plan de ACS · ReservaSalud · v0.1
 
-<!--
-Estructura de las diapositivas 3.8.3 (contenido mínimo de cada sección) y 3.8.4
-(extracto del plan v3.2 de ReservaSalud) del Tema 3.
-Este documento explica el QUÉ y el PORQUÉ. El CÓMO ejecutable vive en el repositorio:
-.github/workflows/, .pre-commit-config.yaml, pyproject.toml, sonar-project.properties...
-Cada cambio de este plan se hace por Pull Request, como el código.
--->
+## Control de versiones
 
 | Versión | Fecha | Autor | Cambios |
 |---|---|---|---|
-| 0.0 | — | — | Plantilla vacía |
+| 0.0 | — | — | Plantilla inicial |
+| 0.1 | 2026-12-06 | E018 | Plan inicial de ACS |
 
-## 1. Propósito, alcance y contexto  ·  Lab 2
-<!-- Producto, usuarios, características críticas ISO/IEC 25010 y requisitos de calidad medibles. -->
+## 1. Propósito, alcance y contexto
 
-## 2. Marco normativo  ·  Lab 2
-<!-- RGPD (datos de salud), CRA o NIS2 (y por qué), ENS si aplica, AI Act para la IA de huecos. -->
+Producto: ReservaSalud.
+Componente: citas-api.
+Versión inicial: 0.9.0.
 
-## 3. Organización y roles  ·  Lab 2
-<!-- Quién decide qué: RACI mínimo, CODEOWNERS, revisor asignado. -->
+Alcance funcional:
+- Reserva de citas.
+- Cancelación de citas.
+- Consulta del historial de pacientes.
+- Consulta de especialidades.
 
-## 4. Objetivos de calidad (SLI, SLO y presupuesto de error)  ·  Lab 5
-<!-- Se completa en el Lab 5. -->
+### Requisitos de calidad
 
-## 5. Estándares y Definition of Done  ·  Lab 2
-<!-- Estilo, revisión, documentación y criterios de aceptación de un PR. -->
+| ID | Característica ISO/IEC 25010 | Requisito medible | Verificación |
+|---|---|---|---|
+| RC-1 | Seguridad: confidencialidad | 0 vulnerabilidades altas o críticas fuera del plazo de corrección | Semgrep, Trivy y SonarQube |
+| RC-2 | Mantenibilidad: modularidad | 0 contratos de arquitectura rotos en main | import-linter |
+| RC-3 | Mantenibilidad: capacidad para ser probado | 100 % de pruebas unitarias superadas sin Docker | pytest |
+| RC-4 | Mantenibilidad: analizabilidad | Complejidad ciclomática máxima de 10 por función | Ruff |
+| RC-5 | Fiabilidad: disponibilidad | Disponibilidad mensual igual o superior al 99,9 % | Lab 5 |
+| RC-6 | Mantenibilidad: analizabilidad | Ratio de deuda técnica del código nuevo igual o inferior al 5 % | SonarQube |
 
-## 6. Estrategia de pruebas  ·  Lab 2 (inicio) y Lab 3
-<!-- Pirámide, tipos de prueba, cobertura, mutación, datos y entornos. -->
+### GQM
 
-## 7. Quality Gates  ·  Lab 2 (G0–G3), Lab 3 (G5), Lab 4 (G4), Lab 5 (G6)
-<!-- Para cada gate: criterio, umbral, acción (hard/soft), responsable y evidencia (diapositivas 3.4.2 y 3.4.3). -->
+| Requisito | Objetivo | Pregunta | Métrica |
+|---|---|---|---|
+| RC-1 | Proteger los datos | ¿Existen vulnerabilidades fuera de plazo? | Número de vulnerabilidades fuera de plazo |
+| RC-2 | Mantener la arquitectura | ¿Se respetan las dependencias? | Contratos rotos |
+| RC-3 | Facilitar las pruebas | ¿Funcionan sin infraestructura? | Porcentaje de pruebas superadas |
+| RC-4 | Reducir la complejidad | ¿Existen funciones demasiado complejas? | V(G) máxima |
+| RC-5 | Mantener la disponibilidad | ¿Está disponible el servicio? | Disponibilidad mensual |
+| RC-6 | Controlar la deuda técnica | ¿Se introduce demasiada deuda? | Ratio de deuda nueva |
 
-## 8. Seguridad y cadena de suministro  ·  Lab 2 y Lab 4
-<!-- SAST, SCA, secretos y plazos de corrección por severidad. -->
+Justificación personal de los requisitos y umbrales:
+[PENDIENTE DE REDACTAR POR E018]
 
-## 9. Despliegue y gestión de cambios  ·  Lab 4
+## 2. Marco normativo
 
-## 10. Observabilidad e incidentes  ·  Lab 5
+| Normativa | Aspecto que debe evaluarse |
+|---|---|
+| RGPD | Protección de datos personales y datos de salud |
+| CRA | Aplicabilidad de los requisitos de ciberseguridad al producto |
+| NIS2 | Aplicabilidad según la entidad y actividad |
+| AI Act | Clasificación de la futura IA de sugerencia de huecos |
+| ENS | Aplicabilidad en sistemas relacionados con el sector público |
 
-## 11. Fiabilidad y resiliencia  ·  Lab 5
+En el laboratorio se utilizarán exclusivamente datos ficticios.
 
-## 12. Métricas e informes  ·  Lab 2 (línea base) y Lab 5
+Justificación personal de aplicabilidad normativa:
+[PENDIENTE DE REDACTAR POR E018]
 
-## 13. Riesgos  ·  Lab 2
-<!-- Riesgos de calidad identificados, probabilidad, impacto y mitigación. -->
+## 3. Organización y responsabilidades
 
-## 14. Mejora continua y revisión  ·  Lab 2
-<!-- Frecuencia de revisión, quién aprueba y dónde queda el historial. -->
+| Actividad | Autor | Revisor | Tech Lead |
+|---|---|---|---|
+| Elaboración de requisitos | R | C | A |
+| Implementación | R/A | C | I |
+| Revisión de PR | C | R/A | I |
+| Ejecución de pruebas | R/A | C | I |
+| Revisión del Plan ACS | R | C | A |
+| Gestión de riesgos | R | C | A |
+
+R: responsable.
+A: responsable último.
+C: consultado.
+I: informado.
+
+## 4. Objetivos de calidad
+
+Pendiente del Lab 5: definición de SLI, SLO y presupuestos de error.
+
+## 5. Estándares y Definition of Done
+
+- Issue asociado al cambio.
+- Rama independiente de main.
+- Commits según Conventional Commits.
+- Pull Request con descripción y evidencias.
+- Pruebas de caracterización superadas.
+- Pruebas unitarias superadas cuando estén implantadas.
+- Ruff sin errores.
+- Contratos de arquitectura cumplidos cuando estén implantados.
+- Gates aplicables superados.
+- Revisión humana y resolución de comentarios.
+- Declaración del uso de IA actualizada.
+
+## 6. Estrategia de pruebas
+
+### Pirámide de pruebas
+
+                    E2E
+               Integración
+            Caracterización
+          Pruebas unitarias
+
+| Tipo | Herramienta | Infraestructura |
+|---|---|---|
+| Unitarias | pytest y dobles | Sin Docker |
+| Caracterización | pytest y cliente HTTP | PostgreSQL y Mailpit |
+| Integración | pytest | Servicios del laboratorio |
+| E2E | Pendiente | Entorno completo |
+
+Cobertura y pruebas de mutación: pendientes del Lab 3.
+
+## 7. Quality Gates
+
+| Gate | Criterio | Umbral | Acción ante fallo | Responsable | Evidencia | Estado |
+|---|---|---|---|---|---|---|
+| G0 | Estilo, secretos y arquitectura | Todos los hooks superados | Bloquear commit | Autor | E12a, E12b | En implantación |
+| G1 | Build, pruebas, SAST y SCA | Todos los checks superados | Bloquear merge | Autor y CI | E13a, E13b, E14a | En implantación |
+| G2 | Quality Gate Sonar way | Passed | Bloquear merge | Autor y CI | SonarQube | En implantación |
+| G3 | Revisión humana | 1 aprobación y conversaciones resueltas | Bloquear merge | Revisor | E14b, E14c | En implantación |
+| G4 | Pendiente de concretar | Pendiente | Pendiente | Pendiente | Pendiente | Planificado |
+| G5 | Pendiente de concretar | Pendiente | Pendiente | Pendiente | Pendiente | Planificado |
+| G6 | Pendiente de concretar | Pendiente | Pendiente | Pendiente | Pendiente | Planificado |
+
+## 8. Seguridad y cadena de suministro
+
+### Plazos de remediación
+
+| Severidad | Plazo |
+|---|---|
+| Crítica | 48 horas |
+| Alta | 7 días |
+| Media | Pendiente de confirmar en Tema 3 |
+| Baja | Pendiente de confirmar en Tema 3 |
+
+### Controles
+
+| Control | Herramienta |
+|---|---|
+| SAST | Semgrep |
+| SCA | Trivy |
+| Detección de secretos | Gitleaks |
+| Actualización de dependencias | Dependabot |
+| Calidad estática | SonarQube Cloud |
+| Gestión de vulnerabilidades | GitHub Security Advisories |
+| Revisión humana | Pull Requests y CODEOWNERS |
+
+## 9. Despliegue y gestión de cambios
+
+Pendiente del Lab 4.
+
+## 10. Observabilidad e incidentes
+
+Pendiente del Lab 5.
+
+## 11. Fiabilidad y resiliencia
+
+Pendiente del Lab 5.
+
+## 12. Métricas e informes
+
+| Indicador | v0.9.0 | v1.0.0 |
+|---|---:|---:|
+| Líneas de código | 431 | Pendiente |
+| Deuda técnica (minutos) | 36 | Pendiente |
+| Ratio de deuda técnica | 0,3 % | Pendiente |
+| Mantenibilidad | A | Pendiente |
+| Vulnerabilidades | 7 | Pendiente |
+| Security Hotspots | 0 | Pendiente |
+| Duplicación | 0,0 % | Pendiente |
+| Complejidad de reservar | 13 | Pendiente |
+| Complejidad de cancelar | 5 | Pendiente |
+| Hotspot servicio_citas.py | 240 | Pendiente |
+| Hotspot main.py | 15 | Pendiente |
+| Concentración del autor principal | 80 % | Pendiente |
+| Conventional Commits | 26,67 % | Pendiente |
+
+### Cálculo de deuda técnica
+
+- Coste estimado de desarrollo: 431 × 30 = 12930 minutos.
+- Deuda técnica: 36 minutos.
+- Ratio calculado: (36 / 12930) × 100 = 0,2784 %.
+- Ratio redondeado: 0,3 %.
+- Calificación de mantenibilidad: A.
+
+### Evidencias
+
+- [E4: línea base SonarQube](../evidencias/lab2/E4_20261203T171103Z.txt)
+- [E5: complejidad y hotspots](../evidencias/lab2/E5_20261206T210928Z.txt)
+
+## 13. Gestión de riesgos
+
+| ID | Riesgo | Probabilidad propuesta | Impacto propuesto | Mitigación |
+|---|---|---|---|---|
+| R-01 | Concentración de conocimiento | Alta | Alto | Revisiones cruzadas y ADR |
+| R-02 | Regresiones durante la refactorización | Alta | Alto | Pruebas de caracterización |
+| R-03 | Exposición de datos | Alta | Alto | SQL parametrizado y SAST |
+| R-04 | Dependencias vulnerables | Media | Alto | Trivy y Dependabot |
+| R-05 | Acoplamiento a infraestructura | Alta | Medio | Puertos, adaptadores y dobles |
+
+Justificación personal de la valoración de riesgos:
+[PENDIENTE DE REDACTAR POR E018]
+
+## 14. Mejora continua y revisión
+
+Propuesta de revisión:
+
+- Frecuencia: al finalizar cada laboratorio.
+- Revisión extraordinaria: incidente o cambio arquitectónico relevante.
+- Responsable de actualización: autor.
+- Revisión: compañero asignado.
+- Historial de cambios: Git, Pull Requests y tabla de versiones.
+- Próxima actualización: cierre del Lab 2.
+
