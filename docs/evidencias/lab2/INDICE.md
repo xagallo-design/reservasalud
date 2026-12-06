@@ -11,3 +11,7 @@
 | E8 | 2026-12-06 | Revisión estructural asistida por IA | [E8_revision-ia.md](E8_revision-ia.md) | ChatGPT |
 | E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261206T223059Z.txt](E9_20261206T223059Z.txt) | `ec6c284` |  |
 | E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261206T223447Z.txt](E9_20261206T223447Z.txt) | `ec6c284` |  |
+| E11a | Prueba de fuego: contratos de arquitectura rotos | [E11a_20261206T223814Z.txt](E11a_20261206T223814Z.txt) | `db7a501` |  |
+| E11b | Tres contratos de arquitectura cumplidos | [E11b_20261206T223833Z.txt](E11b_20261206T223833Z.txt) | `db7a501` |  |
+| E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261206T223613Z.txt](E10a_20261206T223613Z.txt) | `db7a501` |  |
+| E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261206T223642Z.txt](E10b_20261206T223642Z.txt) | `db7a501` |  |
