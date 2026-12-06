@@ -18,3 +18,4 @@
 | E11a | Prueba de fuego: contratos de arquitectura rotos | [E11a_20261206T223814Z.txt](E11a_20261206T223814Z.txt) | `db7a501` | [PR #29](https://github.com/xagallo-design/reservasalud/pull/29) |
 | E11b | Tres contratos de arquitectura cumplidos | [E11b_20261206T223833Z.txt](E11b_20261206T223833Z.txt) | `db7a501` | [PR #29](https://github.com/xagallo-design/reservasalud/pull/29) |
 | E13b | G1 y G2 en verde: cuatro checks superados | [E13b_20261206T232622Z.txt](E13b_20261206T232622Z.txt) | `27184fb` | [Pipeline #47715385589](https://github.com/xagallo-design/reservasalud/actions/runs/47715385589) |
+| E13a | G1 en rojo: prueba controlada de Trivy con python-multipart vulnerable | [E13a_20261206T233757Z.txt](E13a_20261206T233757Z.txt) | `606e6ed` | [Pipeline #](https://github.com/xagallo-design/reservasalud/actions/runs/) |
