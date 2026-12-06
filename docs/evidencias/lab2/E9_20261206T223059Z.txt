@@ -1,0 +1,23 @@
+== EVIDENCIA E9 · alumno=E018 · repo=xagallo-design/reservasalud · rama=refactor/puertos-adaptadores · commit=ec6c284 · hora=2026-12-06T22:30:59Z
+== QUÉ DEMUESTRA: Refactorización por pasos y caracterización en verde sin el servicio heredado
+== ORDEN: bash -c 
+git log --oneline main..HEAD
+test ! -f src/citas_api/servicio_citas.py &&
+echo "Servicio heredado eliminado correctamente" &&
+pytest -m caracterizacion -q &&
+ruff check . &&
+ruff format --check .
+
+
+ec6c284 refactor: retirar ServicioCitas tras migrar a puertos y adaptadores
+4b1fc7d refactor(api): introducir raiz de composicion y casos de uso
+dd50dc2 refactor(adaptadores): implementar persistencia SMTP y reloj
+14e2d2a refactor(aplicacion): extraer casos de uso de citas
+63ee73f refactor(dominio): definir errores modelos y puertos
+Servicio heredado eliminado correctamente
+..............................                                           [100%]
+30 passed in 3.12s
+All checks passed!
+33 files already formatted
+
+== CÓDIGO DE SALIDA: 0

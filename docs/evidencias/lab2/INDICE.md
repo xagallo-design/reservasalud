@@ -9,3 +9,5 @@
 | E4 | Línea base de SonarQube Cloud en main | [E4_20261203T171103Z.txt](E4_20261203T171103Z.txt) | `93c3db4` |  |
 | E5 | Hotspots y bus factor del historial; V(G) con Ruff | [E5_20261206T210928Z.txt](E5_20261206T210928Z.txt) | `0d3fe71` |  |
 | E8 | 2026-12-06 | Revisión estructural asistida por IA | [E8_revision-ia.md](E8_revision-ia.md) | ChatGPT |
+| E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261206T223059Z.txt](E9_20261206T223059Z.txt) | `ec6c284` |  |
+| E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261206T223447Z.txt](E9_20261206T223447Z.txt) | `ec6c284` |  |
