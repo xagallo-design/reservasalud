@@ -2,16 +2,18 @@
 
 | ID | Qué demuestra | Archivo | Commit | Enlace (PR, ejecución del pipeline o Release) |
 |---|---|---|---|---|
-| E1 | Versiones del equipo | [E1_20261203T164816Z.txt](E1_20261203T164816Z.txt) | `2f0fd5e` |  |
-| E2 | Push directo a main rechazado por el ruleset | [E2_20261203T164851Z.txt](E2_20261203T164851Z.txt) | `63625e3` |  |
-| E2b | Ruleset activo en el repositorio | [E2b_20261203T165030Z.txt](E2b_20261203T165030Z.txt) | `2f0fd5e` |  |
-| E3 | Reserva creada, historial y SMS en Mailpit | [E3_20261203T170128Z.txt](E3_20261203T170128Z.txt) | `dc3ced8` |  |
-| E4 | Línea base de SonarQube Cloud en main | [E4_20261203T171103Z.txt](E4_20261203T171103Z.txt) | `93c3db4` |  |
-| E5 | Hotspots y bus factor del historial; V(G) con Ruff | [E5_20261206T210928Z.txt](E5_20261206T210928Z.txt) | `0d3fe71` |  |
-| E8 | 2026-12-06 | Revisión estructural asistida por IA | [E8_revision-ia.md](E8_revision-ia.md) | ChatGPT |
-| E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261206T223059Z.txt](E9_20261206T223059Z.txt) | `ec6c284` |  |
-| E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261206T223447Z.txt](E9_20261206T223447Z.txt) | `ec6c284` |  |
-| E11a | Prueba de fuego: contratos de arquitectura rotos | [E11a_20261206T223814Z.txt](E11a_20261206T223814Z.txt) | `db7a501` |  |
-| E11b | Tres contratos de arquitectura cumplidos | [E11b_20261206T223833Z.txt](E11b_20261206T223833Z.txt) | `db7a501` |  |
-| E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261206T223613Z.txt](E10a_20261206T223613Z.txt) | `db7a501` |  |
-| E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261206T223642Z.txt](E10b_20261206T223642Z.txt) | `db7a501` |  |
+| E1 | Versiones del equipo | [E1_20261203T164816Z.txt](E1_20261203T164816Z.txt) | `2f0fd5e` | [PR #12](https://github.com/xagallo-design/reservasalud/pull/12) |
+| E2 | Push directo a main rechazado por el ruleset | [E2_20261203T164851Z.txt](E2_20261203T164851Z.txt) | `63625e3` | [PR #12](https://github.com/xagallo-design/reservasalud/pull/12) |
+| E2b | Ruleset activo en el repositorio | [E2b_20261203T165030Z.txt](E2b_20261203T165030Z.txt) | `2f0fd5e` | [PR #12](https://github.com/xagallo-design/reservasalud/pull/12) |
+| E3 | Reserva creada, historial y SMS en Mailpit | [E3_20261203T170128Z.txt](E3_20261203T170128Z.txt) | `dc3ced8` | [PR #13](https://github.com/xagallo-design/reservasalud/pull/13) |
+| E4 | Línea base de SonarQube Cloud en main | [E4_20261203T171103Z.txt](E4_20261203T171103Z.txt) | `93c3db4` | [PR #15](https://github.com/xagallo-design/reservasalud/pull/15) |
+| E5 | Hotspots y bus factor del historial; V(G) con Ruff | [E5_20261206T210928Z.txt](E5_20261206T210928Z.txt) | `0d3fe71` | [PR #15](https://github.com/xagallo-design/reservasalud/pull/15) |
+| E6 | Suite de caracterización completa en verde | [E6_20261206T215046Z.txt](E6_20261206T215046Z.txt) | `197dede` | [PR #22](https://github.com/xagallo-design/reservasalud/pull/22) |
+| E7a | Prueba de inyección SQL en rojo antes de corregir | [E7a_20261206T214709Z.txt](E7a_20261206T214709Z.txt) | `197dede` | [PR #22](https://github.com/xagallo-design/reservasalud/pull/22) |
+| E7b | Prueba de inyección SQL en verde tras la consulta parametrizada | [E7b_20261206T215008Z.txt](E7b_20261206T215008Z.txt) | `197dede` | [PR #22](https://github.com/xagallo-design/reservasalud/pull/22) |
+| E8 | Revisión estructural asistida por IA | [E8_revision-ia.md](E8_revision-ia.md) | `90fbfa3` | [PR #24](https://github.com/xagallo-design/reservasalud/pull/24) |
+| E9 | Refactorización por pasos y caracterización en verde sin el servicio heredado | [E9_20261206T223059Z.txt](E9_20261206T223059Z.txt) | `ec6c284` | [PR #26](https://github.com/xagallo-design/reservasalud/pull/26) |
+| E10a | Medición: cinco ejecuciones de cada suite | [E10a_20261206T223613Z.txt](E10a_20261206T223613Z.txt) | `db7a501` | [PR #28](https://github.com/xagallo-design/reservasalud/pull/28) |
+| E10b | Pruebas unitarias en verde con Docker parado | [E10b_20261206T223642Z.txt](E10b_20261206T223642Z.txt) | `db7a501` | [PR #28](https://github.com/xagallo-design/reservasalud/pull/28) |
+| E11a | Prueba de fuego: contratos de arquitectura rotos | [E11a_20261206T223814Z.txt](E11a_20261206T223814Z.txt) | `db7a501` | [PR #29](https://github.com/xagallo-design/reservasalud/pull/29) |
+| E11b | Tres contratos de arquitectura cumplidos | [E11b_20261206T223833Z.txt](E11b_20261206T223833Z.txt) | `db7a501` | [PR #29](https://github.com/xagallo-design/reservasalud/pull/29) |
