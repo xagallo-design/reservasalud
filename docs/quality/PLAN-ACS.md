@@ -212,4 +212,3 @@ Propuesta de revisión:
 - Revisión: compañero asignado.
 - Historial de cambios: Git, Pull Requests y tabla de versiones.
 - Próxima actualización: cierre del Lab 2.
-

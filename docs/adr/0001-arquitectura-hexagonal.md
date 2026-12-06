@@ -132,5 +132,3 @@ Alternativa seleccionada: opción A, arquitectura de puertos y adaptadores.
 Evidencias previstas: E9, E10a, E10b, E11a y E11b.
 
 Valoración personal de las consecuencias y criterios de revisión:
-
-

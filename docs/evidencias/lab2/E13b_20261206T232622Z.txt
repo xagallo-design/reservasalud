@@ -1,0 +1,11 @@
+== EVIDENCIA E13b · alumno=E018 · repo=xagallo-design/reservasalud · rama=ci/gates-g0-g2 · commit=27184fb · hora=2026-12-06T23:26:22Z
+== QUÉ DEMUESTRA: G1 y G2 en verde: cuatro checks superados
+== ORDEN: gh pr checks 31
+
+G1 · Build, estilo, arquitectura y pruebas	pass	35s	https://github.com/xagallo-design/reservasalud/actions/runs/47715385589/job/146290323976	
+G1 · SAST (Semgrep)	pass	24s	https://github.com/xagallo-design/reservasalud/actions/runs/47715385589/job/146290324010	
+G1 · SCA (Trivy)	pass	19s	https://github.com/xagallo-design/reservasalud/actions/runs/47715385589/job/146290323630	
+G2 · SonarQube Cloud (Sonar way)	pass	47s	https://github.com/xagallo-design/reservasalud/actions/runs/47715385589/job/146290533074	
+SonarCloud Code Analysis	pass	25s	https://sonarcloud.io/dashboard?id=xagallo-design_reservasalud&pullRequest=31	
+
+== CÓDIGO DE SALIDA: 0
