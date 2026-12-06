@@ -76,7 +76,7 @@ class ServicioCitas:
         try:
             inicio = datetime.fromisoformat(datos.get("inicio", ""))
         except ValueError:
-            raise HTTPException(status_code=422, detail="Fecha no válida")
+            raise HTTPException(status_code=422, detail="Fecha no válida") from None
         if inicio < datetime.now():
             raise HTTPException(status_code=422, detail="No se puede reservar en el pasado")
         if inicio.weekday() >= 5:
@@ -114,8 +114,14 @@ class ServicioCitas:
                     "INSERT INTO citas (profesional_id, paciente, telefono, especialidad,"
                     " inicio, fin) VALUES (:p, :pa, :t, :e, :i, :f) RETURNING id"
                 ),
-                {"p": elegido.id, "pa": datos["paciente"], "t": tel, "e": esp,
-                 "i": inicio, "f": fin},
+                {
+                    "p": elegido.id,
+                    "pa": datos["paciente"],
+                    "t": tel,
+                    "e": esp,
+                    "i": inicio,
+                    "f": fin,
+                },
             ).scalar()
 
         # Aviso por SMS: la pasarela convierte cada correo en un SMS al número del destinatario
@@ -124,9 +130,16 @@ class ServicioCitas:
         msg["To"] = tel.lstrip("+") + "@sms.reservasalud.test"
         msg["Subject"] = "Cita confirmada"
         msg.set_content(
-            "ReservaSalud: cita de " + esp + " el " + inicio.strftime("%d/%m/%Y")
-            + " a las " + inicio.strftime("%H:%M") + " con " + elegido.nombre
-            + ". Ref. " + str(nuevo_id)
+            "ReservaSalud: cita de "
+            + esp
+            + " el "
+            + inicio.strftime("%d/%m/%Y")
+            + " a las "
+            + inicio.strftime("%H:%M")
+            + " con "
+            + elegido.nombre
+            + ". Ref. "
+            + str(nuevo_id)
         )
         s = smtplib.SMTP(self.smtp_host, self.smtp_port, timeout=10)
         s.send_message(msg)
@@ -165,9 +178,14 @@ class ServicioCitas:
         msg["To"] = fila.telefono.lstrip("+") + "@sms.reservasalud.test"
         msg["Subject"] = "Cita cancelada"
         msg.set_content(
-            "ReservaSalud: se ha cancelado su cita de " + fila.especialidad + " del "
-            + fila.inicio.strftime("%d/%m/%Y") + " a las " + fila.inicio.strftime("%H:%M")
-            + ". Ref. " + str(cita_id)
+            "ReservaSalud: se ha cancelado su cita de "
+            + fila.especialidad
+            + " del "
+            + fila.inicio.strftime("%d/%m/%Y")
+            + " a las "
+            + fila.inicio.strftime("%H:%M")
+            + ". Ref. "
+            + str(cita_id)
         )
         s = smtplib.SMTP(self.smtp_host, self.smtp_port, timeout=10)
         s.send_message(msg)
@@ -179,8 +197,9 @@ class ServicioCitas:
             filas = conn.execute(
                 text(
                     "SELECT id, profesional_id, especialidad, inicio, fin, estado FROM citas"
-                    f" WHERE telefono = '{tel}' ORDER BY inicio"
-                )
+                    " WHERE telefono = :t ORDER BY inicio"
+                ),
+                {"t": tel},
             ).all()
             resultado = []
             for f in filas:
