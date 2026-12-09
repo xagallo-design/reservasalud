@@ -1,0 +1,290 @@
+== EVIDENCIA E13a · alumno=E018 · repo=xagallo-design/reservasalud · rama=test/g1-trivy · commit=606e6ed · hora=2026-12-09T17:56:14Z
+== QUÉ DEMUESTRA: G1 en rojo: prueba controlada de Trivy
+== ORDEN: bash -o pipefail -c gh run view 48367076379 --log-failed | grep -F "G1 · SCA (Trivy)"; gh run view 48367076379 --exit-status
+
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	﻿2026-12-09T17:53:22.5437325Z ##[group]Run aquasecurity/trivy-action@a9c7b0f06e461e9d4b4d1711f154ee024b8d7ab8
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5437760Z with:
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5437972Z   version: v0.76.2
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5438220Z   scan-type: fs
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5438443Z   scan-ref: requirements.txt
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5438683Z   scanners: vuln
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5438899Z   severity: HIGH,CRITICAL
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5439148Z   ignore-unfixed: true
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5439380Z   exit-code: 1
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5439594Z   vuln-type: os,library
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5439804Z   format: table
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5440147Z   cache-dir: /home/runner/work/reservasalud/reservasalud/.cache/trivy
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5440490Z   list-all-pkgs: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5440723Z   cache: true
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5440933Z   skip-setup-trivy: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5442922Z   token-setup-trivy: ***
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5443376Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5492182Z ##[start-action display=Install Trivy;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5588327Z ##[group]Run aquasecurity/setup-trivy@3fb12ec12f41e471780db15c232d5dd185dcb514
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5588680Z with:
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5588918Z   version: v0.76.2
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5589129Z   cache: true
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5591118Z   token: ***
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5591336Z   path: $HOME/.local/bin
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5591731Z   github-server-url: https://github.com
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5592031Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5599385Z ##[start-action display=Binary dir;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.binary-dir]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5622412Z ##[group]Run echo "dir=$HOME/.local/bin/trivy-bin" >> $GITHUB_OUTPUT
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:22.5622965Z ^[[36;1mecho "dir=$HOME/.local/bin/trivy-bin" >> $GITHUB_OUTPUT^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3280852Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3281473Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3378686Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.binary-dir;outcome=success;conclusion=success;duration_ms=777]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3383080Z ##[start-action display=Check the version for caching;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3389966Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run;outcome=skipped;conclusion=skipped;duration_ms=0]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3392114Z ##[start-action display=Restore Trivy binary from cache;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.cache]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3427093Z ##[group]Run actions/cache/restore@9255dc7a253b0ccc959486e2bca901246202afeb
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3427475Z with:
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3427694Z   path: /home/runner/.local/bin/trivy-bin
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3428039Z   key: trivy-binary-v0.76.2-Linux-X64
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3428310Z   enableCrossOsArchive: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3428574Z   fail-on-cache-miss: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3428839Z   lookup-only: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.3429051Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:23.5386274Z Cache hit for: trivy-binary-v0.76.2-Linux-X64
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.2827587Z Received 48191887 of 48191887 (100.0%), 74.5 MBs/sec
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.2828134Z Cache Size: ~46 MB (48191887 B)
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.2846186Z [command]/usr/bin/tar -xf /home/runner/work/_temp/5f576a5f-0da7-4939-940d-a35a3ba09b91/cache.tzst -P -C /home/runner/work/reservasalud/reservasalud --use-compress-program unzstd
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.4766307Z Cache restored successfully
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7851293Z Cache restored from key: trivy-binary-v0.76.2-Linux-X64
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7916886Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.cache;outcome=success;conclusion=success;duration_ms=1452]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7919510Z ##[start-action display=Checkout install script;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__actions_checkout]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7925496Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__actions_checkout;outcome=skipped;conclusion=skipped;duration_ms=0]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7928276Z ##[start-action display=Install Trivy;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run_2]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7932639Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7934859Z ##[start-action display=Add Trivy binary to $GITHUB_PATH;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run_3]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7952777Z ##[group]Run echo /home/runner/.local/bin/trivy-bin >> $GITHUB_PATH
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7953454Z ^[[36;1mecho /home/runner/.local/bin/trivy-bin >> $GITHUB_PATH^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7982243Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.7982958Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8034412Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__run_3;outcome=success;conclusion=success;duration_ms=9]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8036722Z ##[start-action display=Save Trivy binary to cache;id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__actions_cache]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8043980Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy.__actions_cache;outcome=skipped;conclusion=skipped;duration_ms=0]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8054318Z ##[end-action id=__aquasecurity_trivy-action.__aquasecurity_setup-trivy;outcome=success;conclusion=success;duration_ms=2256]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8056472Z ##[start-action display=Get current date;id=__aquasecurity_trivy-action.date]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8070079Z ##[group]Run echo "date=$(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8070465Z ^[[36;1mecho "date=$(date +'%Y-%m-%d')" >> $GITHUB_OUTPUT^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8093859Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8094279Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8147521Z ##[end-action id=__aquasecurity_trivy-action.date;outcome=success;conclusion=success;duration_ms=9]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8149653Z ##[start-action display=Restore DB from cache;id=__aquasecurity_trivy-action.__actions_cache]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8180914Z ##[group]Run actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8181245Z with:
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8181579Z   path: /home/runner/work/reservasalud/reservasalud/.cache/trivy
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8181920Z   key: cache-trivy-2026-12-09
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8182161Z   restore-keys: cache-trivy-
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8182445Z   enableCrossOsArchive: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8182721Z   fail-on-cache-miss: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8182993Z   lookup-only: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8183357Z   save-always: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.8183581Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:24.9676629Z Cache hit for restore-key: cache-trivy-2026-12-06
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:25.9838210Z Received 106801092 of 106801092 (100.0%), 104.9 MBs/sec
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:25.9839385Z Cache Size: ~102 MB (106801092 B)
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:25.9859873Z [command]/usr/bin/tar -xf /home/runner/work/_temp/68272c13-55ab-41b6-be97-c742e6014d45/cache.tzst -P -C /home/runner/work/reservasalud/reservasalud --use-compress-program unzstd
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0311354Z Cache restored successfully
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0400568Z Cache restored from key: cache-trivy-2026-12-06
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0488063Z ##[end-action id=__aquasecurity_trivy-action.__actions_cache;outcome=success;conclusion=success;duration_ms=2233]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0498000Z ##[start-action display=Set GitHub Path;id=__aquasecurity_trivy-action.__run]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0616147Z ##[group]Run echo "$GITHUB_ACTION_PATH" >> $GITHUB_PATH
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0616584Z ^[[36;1mecho "$GITHUB_ACTION_PATH" >> $GITHUB_PATH^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0645570Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0645938Z env:
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0646369Z   GITHUB_ACTION_PATH: /home/runner/work/_actions/aquasecurity/trivy-action/a9c7b0f06e461e9d4b4d1711f154ee024b8d7ab8
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0646864Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0735563Z ##[end-action id=__aquasecurity_trivy-action.__run;outcome=success;conclusion=success;duration_ms=23]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0737992Z ##[start-action display=Clear Trivy Envs file;id=__aquasecurity_trivy-action.__run_2]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0987352Z ##[group]Run rm -f trivy_envs.txt
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0987805Z ^[[36;1mrm -f trivy_envs.txt^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.0988273Z ^[[36;1mtouch trivy_envs.txt^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1015256Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1015585Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1132000Z ##[end-action id=__aquasecurity_trivy-action.__run_2;outcome=success;conclusion=success;duration_ms=39]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1137089Z ##[start-action display=Set Trivy environment variables;id=__aquasecurity_trivy-action.__run_3]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1381668Z ##[group]Run # Note: There is currently no way to distinguish between undefined variables and empty strings in GitHub Actions.
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1382486Z ^[[36;1m# Note: There is currently no way to distinguish between undefined variables and empty strings in GitHub Actions.^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1383086Z ^[[36;1m# This limitation affects how we handle default values and empty inputs.^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1383766Z ^[[36;1m# For more information, see: https://github.com/actions/runner/issues/924^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1384171Z ^[[36;1m^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1384516Z ^[[36;1m# The following logic implements the configuration priority described in the README:^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1384901Z ^[[36;1m#^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1385191Z ^[[36;1m# Inputs^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1385469Z ^[[36;1m# Environment Variables^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1385801Z ^[[36;1m# Config File^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1386051Z ^[[36;1m# Defaults^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1386274Z ^[[36;1m#^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1386670Z ^[[36;1m# As noted above defaults are awkward to handle as GitHub Actions will inject those values as the input^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1387202Z ^[[36;1m# if the caller doesn't provide them, thus if the input matches the default we don't set it as we^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1387945Z ^[[36;1m# can't tell the difference.  Plus if we did set it when it was the default value then it could potentially^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1388549Z ^[[36;1m# override an external environment variable, or something in the callers configuration file, which then wouldn't^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1389099Z ^[[36;1m# match the configuration priority that is documented.^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1389432Z ^[[36;1mset_env_var_if_provided() {^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1389704Z ^[[36;1m  local var_name="$1"^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1390011Z ^[[36;1m  local input_value="$2"^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1390266Z ^[[36;1m  local default_value="$3"^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1390574Z ^[[36;1m^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1390873Z ^[[36;1m  if [ -n "$input_value" ] && [ "$input_value" != "$default_value" ]; then^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1391311Z ^[[36;1m    # If action was provided with explicit input by the caller set that^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1391854Z ^[[36;1m    # Use printf %q to safely escape special characters and prevent command injection^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1392347Z ^[[36;1m    printf 'export %s=%q\n' "$var_name" "$input_value" >> trivy_envs.txt^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1392716Z ^[[36;1m  fi^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1392913Z ^[[36;1m}^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1393186Z ^[[36;1m^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1393628Z ^[[36;1m# Set environment variables, handling those with default values^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1394153Z ^[[36;1m# cf. https://aquasecurity.github.io/trivy/latest/docs/configuration/#environment-variables^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1394750Z ^[[36;1mset_env_var_if_provided "TRIVY_INPUT" "$INPUT_INPUT" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1395143Z ^[[36;1mset_env_var_if_provided "TRIVY_EXIT_CODE" "$INPUT_EXIT_CODE" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1395626Z ^[[36;1mset_env_var_if_provided "TRIVY_IGNORE_UNFIXED" "$INPUT_IGNORE_UNFIXED" "false"^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1396069Z ^[[36;1mset_env_var_if_provided "TRIVY_PKG_TYPES" "$INPUT_VULN_TYPE" "os,library"^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1396611Z ^[[36;1mset_env_var_if_provided "TRIVY_SEVERITY" "$INPUT_SEVERITY" "UNKNOWN,LOW,MEDIUM,HIGH,CRITICAL"^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1397174Z ^[[36;1mset_env_var_if_provided "TRIVY_FORMAT" "$INPUT_FORMAT" "table"^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1397619Z ^[[36;1mset_env_var_if_provided "TRIVY_TEMPLATE" "$INPUT_TEMPLATE" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1398001Z ^[[36;1mset_env_var_if_provided "TRIVY_OUTPUT" "$INPUT_OUTPUT" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1398390Z ^[[36;1mset_env_var_if_provided "TRIVY_SKIP_DIRS" "$INPUT_SKIP_DIRS" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1398839Z ^[[36;1mset_env_var_if_provided "TRIVY_SKIP_FILES" "$INPUT_SKIP_FILES" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1399228Z ^[[36;1mset_env_var_if_provided "TRIVY_TIMEOUT" "$INPUT_TIMEOUT" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1399707Z ^[[36;1mset_env_var_if_provided "TRIVY_IGNORE_POLICY" "$INPUT_IGNORE_POLICY" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1400108Z ^[[36;1mset_env_var_if_provided "TRIVY_QUIET" "$INPUT_HIDE_PROGRESS" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1400563Z ^[[36;1mset_env_var_if_provided "TRIVY_LIST_ALL_PKGS" "$INPUT_LIST_ALL_PKGS" "false"^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1400978Z ^[[36;1mset_env_var_if_provided "TRIVY_SCANNERS" "$INPUT_SCANNERS" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1401556Z ^[[36;1mset_env_var_if_provided "TRIVY_CONFIG" "$INPUT_TRIVY_CONFIG" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1401954Z ^[[36;1mset_env_var_if_provided "TRIVY_TF_VARS" "$INPUT_TF_VARS" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1402378Z ^[[36;1mset_env_var_if_provided "TRIVY_DOCKER_HOST" "$INPUT_DOCKER_HOST" ""^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1427378Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1427717Z env:
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1427956Z   INPUT_INPUT: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1428217Z   INPUT_EXIT_CODE: 1
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1428473Z   INPUT_IGNORE_UNFIXED: true
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1428781Z   INPUT_VULN_TYPE: os,library
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1429071Z   INPUT_SEVERITY: HIGH,CRITICAL
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1429311Z   INPUT_FORMAT: table
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1429608Z   INPUT_TEMPLATE: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1429826Z   INPUT_OUTPUT: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1430059Z   INPUT_SKIP_DIRS: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1430415Z   INPUT_SKIP_FILES: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1430649Z   INPUT_TIMEOUT: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1430932Z   INPUT_IGNORE_POLICY: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1431171Z   INPUT_HIDE_PROGRESS: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1431450Z   INPUT_LIST_ALL_PKGS: false
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1431721Z   INPUT_SCANNERS: vuln
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1431988Z   INPUT_TRIVY_CONFIG: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1432215Z   INPUT_TF_VARS: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1432468Z   INPUT_DOCKER_HOST: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1432696Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1566803Z ##[end-action id=__aquasecurity_trivy-action.__run_3;outcome=success;conclusion=success;duration_ms=42]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1570344Z ##[start-action display=Run Trivy;id=__aquasecurity_trivy-action.__run_4]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1883933Z ##[group]Run entrypoint.sh
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1884218Z ^[[36;1mentrypoint.sh^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1907966Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1908411Z env:
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1908640Z   INPUT_SCAN_TYPE: fs
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1908888Z   INPUT_IMAGE_REF: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1909186Z   INPUT_SCAN_REF: requirements.txt
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1909459Z   INPUT_TRIVYIGNORES: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1909810Z   INPUT_GITHUB_PAT: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1910040Z   INPUT_LIMIT_SEVERITIES_FOR_SARIF: 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1910382Z   TRIVY_CACHE_DIR: /home/runner/work/reservasalud/reservasalud/.cache/trivy
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.1910774Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.2014360Z Running Trivy with options: trivy fs requirements.txt
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.2511372Z 2026-12-09T17:53:27Z	INFO	[vulndb] Need to update DB
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.2512277Z 2026-12-09T17:53:27Z	INFO	[vulndb] Downloading vulnerability DB...
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:27.2512977Z 2026-12-09T17:53:27Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1398996Z 13.95 MiB / 146.66 MiB [----->_______________________________________________________] 9.51% ? p/s ?52.20 MiB / 146.66 MiB [--------------------->______________________________________] 35.59% ? p/s ?117.01 MiB / 146.66 MiB [----------------------------------------------->___________] 79.78% ? p/s ?146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 221.00 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 221.00 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 221.00 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 206.75 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 206.75 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 206.75 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 193.41 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 193.41 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 193.41 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 180.93 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 180.93 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 180.93 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 169.26 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 169.26 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 169.26 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [------------------------------------------->] 100.00% 158.34 MiB p/s ETA 0s146.66 MiB / 146.66 MiB [-----------------------------------------------] 100.00% 39.36 MiB p/s 3.9s2026-12-09T17:53:32Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1459325Z 2026-12-09T17:53:32Z	INFO	[vuln] Vulnerability scanning is enabled
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1466185Z 2026-12-09T17:53:32Z	WARN	[pip] Unable to find python `site-packages` directory. License detection is skipped.	err="site-packages directory not found"
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1471710Z 2026-12-09T17:53:32Z	INFO	Number of language-specific files	num=1
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1473608Z 2026-12-09T17:53:32Z	INFO	[pip] Detecting vulnerabilities...
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1491291Z 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1491774Z Report Summary
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1491990Z 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1492491Z ┌──────────────────┬──────┬─────────────────┐
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1493007Z │      Target      │ Type │ Vulnerabilities │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1494149Z ├──────────────────┼──────┼─────────────────┤
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1494714Z │ requirements.txt │ pip  │        4        │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1495163Z └──────────────────┴──────┴─────────────────┘
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1495482Z Legend:
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1495810Z - '-': Not scanned
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1496114Z - '0': Clean (no security findings detected)
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1496326Z 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1496356Z 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1496490Z For OSS Maintainers: VEX Notice
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1496758Z --------------------------------
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1497493Z If you're an OSS maintainer and Trivy has detected vulnerabilities in your project that you believe are not actually exploitable, consider issuing a VEX (Vulnerability Exploitability eXchange) statement.
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1498489Z VEX allows you to communicate the actual status of vulnerabilities in your project, improving security transparency and reducing false positives for your users.
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1499284Z Learn more and start using VEX: https://trivy.dev/docs/v0.76/guide/supply-chain/vex/repo#publishing-vex-documents
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1499676Z 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1499883Z To disable this notice, set the TRIVY_DISABLE_VEX_NOTICE environment variable.
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1500157Z 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1500161Z 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1500311Z requirements.txt (pip)
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1500584Z ======================
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1500830Z Total: 4 (HIGH: 4, CRITICAL: 0)
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1500990Z 
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1501436Z ┌──────────────────┬────────────────┬──────────┬────────┬───────────────────┬───────────────┬──────────────────────────────────────────────────────────────┐
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1502340Z │     Library      │ Vulnerability  │ Severity │ Status │ Installed Version │ Fixed Version │                            Title                             │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1503161Z ├──────────────────┼────────────────┼──────────┼────────┼───────────────────┼───────────────┼──────────────────────────────────────────────────────────────┤
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1504337Z │ python-multipart │ CVE-2024-53981 │ HIGH     │ fixed  │ 0.0.17            │ 0.0.18        │ python-multipart: python-multipart has a DoS via deformation │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1505240Z │                  │                │          │        │                   │               │ `multipart/form-data` boundary                               │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1505971Z │                  │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2024-53981                   │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1506877Z │                  ├────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1507940Z │                  │ CVE-2026-24486 │          │        │                   │ 0.0.22        │ python-multipart: Python-Multipart: Arbitrary file write via │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1508803Z │                  │                │          │        │                   │               │ path traversal vulnerability                                 │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1509580Z │                  │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-24486                   │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1510457Z │                  ├────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1511507Z │                  │ CVE-2026-42561 │          │        │                   │ 0.0.27        │ python-multipart: python-multipart: Denial of Service via    │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1512321Z │                  │                │          │        │                   │               │ excessive multipart part headers                             │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1513019Z │                  │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-42561                   │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1513837Z │                  ├────────────────┤          │        │                   ├───────────────┼──────────────────────────────────────────────────────────────┤
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1514570Z │                  │ CVE-2026-53539 │          │        │                   │ 0.0.30        │ python-multipart: Python-Multipart: Denial of Service via    │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1515257Z │                  │                │          │        │                   │               │ crafted form-urlencoded bodies                               │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1516042Z │                  │                │          │        │                   │               │ https://avd.aquasec.com/nvd/cve-2026-53539                   │
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1516747Z └──────────────────┴────────────────┴──────────┴────────┴───────────────────┴───────────────┴──────────────────────────────────────────────────────────────┘
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1527259Z ##[error]Process completed with exit code 1.
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1534967Z ##[end-action id=__aquasecurity_trivy-action.__run_4;outcome=failure;conclusion=failure;duration_ms=4996]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1539030Z ##[start-action display=Remove Trivy Envs file;id=__aquasecurity_trivy-action.__run_5]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1657919Z ##[group]Run rm -f trivy_envs.txt
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1658282Z ^[[36;1mrm -f trivy_envs.txt^[[0m
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1686555Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1686951Z ##[endgroup]
+G1 · SCA (Trivy)	Buscar vulnerabilidades altas y críticas en las dependencias	2026-12-09T17:53:32.1754695Z ##[end-action id=__aquasecurity_trivy-action.__run_5;outcome=success;conclusion=success;duration_ms=21]
+
+X test/g1-trivy Calidad xagallo-design/reservasalud#32 · 48367076379
+Triggered via workflow_dispatch about 3 minutes ago
+
+JOBS
+✓ G1 · SAST (Semgrep) in 28s (ID 148528845945)
+X G1 · SCA (Trivy) in 20s (ID 148528846744)
+  ✓ Set up job
+  ✓ Descargar el código
+  X Buscar vulnerabilidades altas y críticas en las dependencias
+  ✓ Post Buscar vulnerabilidades altas y críticas en las dependencias
+  ✓ Post Descargar el código
+  ✓ Complete job
+✓ G1 · Build, estilo, arquitectura y pruebas in 30s (ID 148528846772)
+X G2 · SonarQube Cloud (Sonar way) in 50s (ID 148529248347)
+  ✓ Set up job
+  ✓ Descargar el código con todo su historial
+  ✓ Recuperar el informe de cobertura de G1
+  X Analizar y esperar el veredicto del quality gate
+  ✓ Post Descargar el código con todo su historial
+  ✓ Complete job
+
+ANNOTATIONS
+X Process completed with exit code 1.
+G1 · SCA (Trivy): .github#242
+
+X Action failed: The process '/opt/hostedtoolcache/sonar-scanner-cli/8.4.0-build.16527/linux-x64/bin/sonar-scanner' failed with exit code 3
+G2 · SonarQube Cloud (Sonar way): .github#260
+
+
+ARTIFACTS
+cobertura
+
+To see what failed, try: gh run view 48367076379 --log-failed
+View this run on GitHub: https://github.com/xagallo-design/reservasalud/actions/runs/48367076379
+
+== CÓDIGO DE SALIDA: 1
