@@ -1,0 +1,7 @@
+== EVIDENCIA E15 · alumno=E018 · repo=xagallo-design/reservasalud · rama=docs/evidencia-e15 · commit=9858b6e · hora=2026-12-09T18:32:45Z
+== QUÉ DEMUESTRA: Release v1.0.0 con notas y paquete de evidencias
+== ORDEN: gh release view v1.0.0 --json tagName,url,assets
+
+{"assets":[{"apiUrl":"https://api.github.com/repos/xagallo-design/reservasalud/releases/assets/856690398","contentType":"application/x-gtar","createdAt":"2026-12-09T18:32:28Z","digest":"sha256:3e7d40629db31196b9383655f462a4ca015702cc847a25634f29ef0c22dc5c73","downloadCount":0,"id":"RA_kwDOWFs--M4zEA7e","label":"","name":"evidencias-lab2-E018.tar.gz","size":18091,"state":"uploaded","updatedAt":"2026-12-09T18:32:28Z","url":"https://github.com/xagallo-design/reservasalud/releases/download/v1.0.0/evidencias-lab2-E018.tar.gz"},{"apiUrl":"https://api.github.com/repos/xagallo-design/reservasalud/releases/assets/856690399","contentType":"application/octet-stream","createdAt":"2026-12-09T18:32:28Z","digest":"sha256:6012b1cbd7049c0d9fc2535a02ed5f63d4bb47cbc5f057f0ea8fb8cf87535bf1","downloadCount":0,"id":"RA_kwDOWFs--M4zEA7f","label":"","name":"evidencias-lab2-E018.tar.gz.sha256","size":94,"state":"uploaded","updatedAt":"2026-12-09T18:32:28Z","url":"https://github.com/xagallo-design/reservasalud/releases/download/v1.0.0/evidencias-lab2-E018.tar.gz.sha256"}],"tagName":"v1.0.0","url":"https://github.com/xagallo-design/reservasalud/releases/tag/v1.0.0"}
+
+== CÓDIGO DE SALIDA: 0
