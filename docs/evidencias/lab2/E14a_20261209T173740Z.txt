@@ -1,0 +1,50 @@
+== EVIDENCIA E14a · alumno=E018 · repo=xagallo-design/reservasalud · rama=test/g1-semgrep · commit=402f8fd · hora=2026-12-09T17:37:40Z
+== QUÉ DEMUESTRA: G1: Semgrep bloquea el patron SQL de prueba
+== ORDEN: bash -c gh run view 48363478249 --log-failed; gh pr checks
+
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	﻿2026-12-09T17:35:52.5110020Z ##[group]Run semgrep scan --config p/python --config .semgrep/ --error --metrics=off src
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:52.5110836Z ^[[36;1msemgrep scan --config p/python --config .semgrep/ --error --metrics=off src^[[0m
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:52.5113712Z shell: sh -e {0}
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:52.5114045Z ##[endgroup]
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.1567949Z                
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.1568479Z                
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.1569069Z ┌─────────────┐
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.1569485Z │ Scan Status │
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.1569868Z └─────────────┘
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.1570219Z   Scanning 16 files tracked by git with 152 Code rules:
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.1589149Z   Scanning 16 files with 152 python rules.
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3754154Z                   
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3754580Z                   
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3755223Z ┌────────────────┐
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3755513Z │ 1 Code Finding │
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3755799Z └────────────────┘
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3756153Z                          
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3756416Z     src/prueba_semgrep.py
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3756861Z    ❯❯❱ semgrep.sql-construida-con-cadenas
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3757159Z           ❰❰ Blocking ❱❱
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3757649Z           SQL construido concatenando o formateando cadenas: riesgo de inyección SQL (CWE-89). Pasad los
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3758287Z           valores como parámetros con nombre, p. ej. text("... WHERE telefono = :t") y {"t": telefono}. 
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3758756Z                                                                                                         
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3759154Z             7┆ return sqlalchemy.text(consulta)
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3759322Z 
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3798238Z                 
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3798747Z                 
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3799248Z ┌──────────────┐
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3799548Z │ Scan Summary │
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3799861Z └──────────────┘
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3800197Z ✅ Scan completed successfully.
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3801072Z  • Findings: 1 (1 blocking)
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3801502Z  • Rules run: 152
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3801881Z  • Targets scanned: 16
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3802248Z  • Parsed lines: ~100.0%
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3802637Z  • Scan was limited to files tracked by git
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3803312Z  • For a detailed list of skipped files and lines, run semgrep with the --verbose flag
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.3803881Z Ran 152 rules on 16 files: 1 finding.
+G1 · SAST (Semgrep)	Analizar con las reglas de Python y las propias del proyecto	2026-12-09T17:35:54.5616938Z ##[error]Process completed with exit code 1.
+G1 · SAST (Semgrep)	fail	33s	https://github.com/xagallo-design/reservasalud/actions/runs/48363478249/job/148516047032	
+G1 · Build, estilo, arquitectura y pruebas	pass	48s	https://github.com/xagallo-design/reservasalud/actions/runs/48363478249/job/148516047133	
+G1 · SCA (Trivy)	pass	35s	https://github.com/xagallo-design/reservasalud/actions/runs/48363478249/job/148516046451	
+G2 · SonarQube Cloud (Sonar way)	pass	48s	https://github.com/xagallo-design/reservasalud/actions/runs/48363478249/job/148516670625	
+SonarCloud Code Analysis	pass	28s	https://sonarcloud.io/dashboard?id=xagallo-design_reservasalud&pullRequest=34	
+
+== CÓDIGO DE SALIDA: 1
