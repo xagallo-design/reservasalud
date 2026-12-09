@@ -1,0 +1,22 @@
+== EVIDENCIA E12a · alumno=E018 · repo=xagallo-design/reservasalud · rama=test/prueba-g0 · commit=51e5e34 · hora=2026-12-09T17:14:51Z
+== QUÉ DEMUESTRA: G0: Gitleaks bloquea un secreto
+== ORDEN: git commit -m test: prueba de fuego de G0
+
+trim trailing whitespace.............................(no files to check)Skipped
+fix end of files.....................................(no files to check)Skipped
+check yaml...........................................(no files to check)Skipped
+check toml...........................................(no files to check)Skipped
+check for merge conflicts............................(no files to check)Skipped
+check for added large files..........................(no files to check)Skipped
+ruff check...........................................(no files to check)Skipped
+ruff format..........................................(no files to check)Skipped
+Detect hardcoded secrets.............................(no files to check)Skipped
+Contratos de arquitectura (import-linter)............(no files to check)Skipped
+On branch test/prueba-g0
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	docs/evidencias/lab2/E12a_20261209T171451Z.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+== CÓDIGO DE SALIDA: 1

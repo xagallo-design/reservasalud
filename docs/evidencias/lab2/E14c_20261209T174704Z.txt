@@ -1,0 +1,7 @@
+== EVIDENCIA E14c · alumno=E018 · repo=xagallo-design/reservasalud · rama=test/g3-revision · commit=bfac566 · hora=2026-12-09T17:47:04Z
+== QUÉ DEMUESTRA: G3: estado del PR sin aprobacion
+== ORDEN: gh pr view 35 --json mergeStateStatus,reviewDecision
+
+{"mergeStateStatus":"BLOCKED","reviewDecision":"REVIEW_REQUIRED"}
+
+== CÓDIGO DE SALIDA: 0

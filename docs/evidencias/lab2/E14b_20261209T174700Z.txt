@@ -1,0 +1,9 @@
+== EVIDENCIA E14b · alumno=E018 · repo=xagallo-design/reservasalud · rama=test/g3-revision · commit=bfac566 · hora=2026-12-09T17:47:00Z
+== QUÉ DEMUESTRA: G3: la fusion sin aprobacion se rechaza
+== ORDEN: gh pr merge 35 --squash
+
+X Pull request xagallo-design/reservasalud#35 is not mergeable: the base branch policy prohibits the merge.
+To have the pull request merged after all the requirements have been met, add the `--auto` flag.
+To use administrator privileges to immediately merge the pull request, add the `--admin` flag.
+
+== CÓDIGO DE SALIDA: 1
