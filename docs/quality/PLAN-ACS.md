@@ -123,6 +123,27 @@ Cobertura y pruebas de mutación: pendientes del Lab 3.
 | G5 | Pendiente de concretar | Pendiente | Pendiente | Pendiente | Pendiente | Planificado |
 | G6 | Pendiente de concretar | Pendiente | Pendiente | Pendiente | Pendiente | Planificado |
 
+### Estado de implantación de los Quality Gates — Lab 2
+
+| Gate | Estado | Evidencias |
+|---|---|---|
+| G0 | Implantado | E12a y E12b |
+| G1 | Implantado | E13a, E13b y E14a |
+| G2 | Implantado | E13b y Quality Gate de main |
+| G3 | Implantado | E14b y E14c |
+| G4 | Planificado | Lab 4 |
+| G5 | Planificado | Lab 3 |
+| G6 | Planificado | Lab 5 |
+
+### Referencias de verificación
+
+- G0: evidencias E12a y E12b del directorio de evidencias.
+- G1: [Pipeline de Trivy](https://github.com/xagallo-design/reservasalud/actions/runs/48367076379).
+- G1: [Pipeline de Semgrep](https://github.com/xagallo-design/reservasalud/actions/runs/48363478249).
+- G2: [Quality Gate de SonarCloud](https://sonarcloud.io/dashboard?id=xagallo-design_reservasalud&branch=main).
+- G3: [PR de prueba de revisión obligatoria](https://github.com/xagallo-design/reservasalud/pull/35).
+- [Índice de evidencias](../evidencias/lab2/INDICE.md).
+
 ## 8. Seguridad y cadena de suministro
 
 ### Plazos de remediación
@@ -188,6 +209,59 @@ Pendiente del Lab 5.
 
 - [E4: línea base SonarQube](../evidencias/lab2/E4_20261203T171103Z.txt)
 - [E5: complejidad y hotspots](../evidencias/lab2/E5_20261206T210928Z.txt)
+
+### Métricas finales del Lab 2 — v1.0.0
+
+| Métrica | Línea base v0.9.0 | Resultado final v1.0.0 |
+|---|---:|---:|
+| Complejidad ciclomática máxima V(G) | 13 | 8 |
+| Líneas de código (ncloc) | 431 | 405 |
+| Vulnerabilidades | 7 | 0 |
+| Security Hotspots | 0 | 0 |
+| Duplicación | 0,0 % | 0,0 % |
+| Deuda técnica | 36 min | 0 min |
+| Ratio de deuda técnica | 0,3 % | 0,0 % |
+| Calificación de mantenibilidad | A | A |
+| Cobertura global | No medida | 94,7 % |
+| Pruebas de caracterización superadas | No medida | 31 |
+| Pruebas restantes superadas | No medida | 18 |
+| Total de pruebas superadas | No medida | 49 |
+
+### Cálculo de la deuda técnica
+
+| Concepto | Línea base | Resultado final |
+|---|---:|---:|
+| Coste estimado por línea | 30 min | 30 min |
+| Coste total de desarrollo | 12.930 min | 12.150 min |
+| Coste total en horas | 215,5 h | 202,5 h |
+| Coste total en jornadas de 8 horas | 26,9375 | 25,3125 |
+| Deuda técnica | 36 min | 0 min |
+| Ratio calculado | 0,2784 % | 0,0000 % |
+| Ratio mostrado por SonarCloud | 0,3 % | 0,0 % |
+
+### Variación de indicadores
+
+| Indicador | Variación |
+|---|---:|
+| Reducción de complejidad máxima | 38,46 % |
+| Reducción de líneas de código | 6,03 % |
+| Reducción de vulnerabilidades | 100 % |
+| Reducción de deuda técnica registrada | 100 % |
+
+### Resultados de ejecución de pruebas
+
+| Suite | Pruebas superadas | Tiempo |
+|---|---:|---:|
+| Suite completa | 49 | 4,27 s |
+| Caracterización | 31 | 3,26 s |
+
+### Fuentes de medición
+
+- Ruff C901: complejidad máxima de 8 en validar_solicitud.
+- Pytest: 49 pruebas superadas.
+- SonarCloud: cobertura global del 94,7 %.
+- [Panel de SonarCloud](https://sonarcloud.io/dashboard?id=xagallo-design_reservasalud&branch=main).
+- [Índice de evidencias](../evidencias/lab2/INDICE.md).
 
 ## 13. Gestión de riesgos
 
