@@ -24,3 +24,4 @@
 | E14a | G1: Semgrep bloquea el patron SQL de prueba | [E14a_20261209T173740Z.txt](E14a_20261209T173740Z.txt) | `402f8fd` | [Pipeline #48363478249](https://github.com/xagallo-design/reservasalud/actions/runs/48363478249) |
 | E14b | G3: la fusion sin aprobacion se rechaza | [E14b_20261209T174700Z.txt](E14b_20261209T174700Z.txt) | `bfac566` | [PR #35](https://github.com/xagallo-design/reservasalud/pull/35) |
 | E14c | G3: estado del PR sin aprobacion | [E14c_20261209T174704Z.txt](E14c_20261209T174704Z.txt) | `bfac566` | [PR #35](https://github.com/xagallo-design/reservasalud/pull/35) |
+| E15 | Release v1.0.0 con notas y paquete de evidencias | [E15_20261209T183245Z.txt](E15_20261209T183245Z.txt) | `9858b6e` | [Release v1.0.0](https://github.com/xagallo-design/reservasalud/releases/tag/v1.0.0) |
